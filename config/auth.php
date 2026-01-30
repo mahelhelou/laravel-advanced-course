@@ -40,6 +40,16 @@ return [
             'driver' => 'session',
             'provider' => 'users',
         ],
+
+        'company-api' => [
+            'driver' => 'sanctum',
+            'provider' => 'companies',
+        ],
+
+        'employee-api' => [
+            'driver' => 'sanctum',
+            'provider' => 'employees',
+        ],
     ],
 
     /*
@@ -63,6 +73,16 @@ return [
         'users' => [
             'driver' => 'eloquent',
             'model' => env('AUTH_MODEL', App\Models\User::class),
+
+            'companies' => [
+                'driver' => 'eloquent',
+                'model' => App\Models\Company::class,
+            ],
+
+            'employees' => [
+                'driver' => 'eloquent',
+                'model' => App\Models\Employee::class,
+            ],
         ],
 
         // 'users' => [
